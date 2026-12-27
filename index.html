@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mộc Lâm — Cây kiểng & bonsai cho không gian sống</title>
+  <meta name="description" content="Mộc Lâm — vườn cây kiểng, bonsai, sen đá, cây phong thủy và cây nội thất được chọn lọc thủ công. Giao hàng cẩn thận toàn quốc, cam kết cây khỏe 30 ngày.">
+  <meta name="theme-color" content="#173625">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Mộc Lâm — Một chút xanh, cả ngày an yên">
+  <meta property="og:description" content="Cây kiểng, bonsai và sen đá được chọn lọc thủ công, giao tận cửa kèm cẩm nang chăm sóc riêng.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Tối ưu tải trang: font & ảnh hero được tải sớm -->
+  <link rel="preload" href="assets/fonts/be-vietnam-pro-normal-400-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/be-vietnam-pro-normal-500-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-normal-500-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="assets/images/hero/hero-main-1600.webp" imagesrcset="assets/images/hero/hero-main-800.webp 800w, assets/images/hero/hero-main-1600.webp 1600w" imagesizes="(min-width: 1024px) 520px, 100vw">
+
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/utils.js"></script>
+  <script defer src="assets/js/store.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/pages-home.js"></script>
+  <script defer src="assets/js/pages-shop.js"></script>
+  <script defer src="assets/js/pages-product.js"></script>
+  <script defer src="assets/js/pages-cart.js"></script>
+  <script defer src="assets/js/pages-checkout.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Icon sprite (inline, không cần request ngoài) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5c-7.8 0-14 3.3-14 10.2 0 2.6 2 4.6 4.6 4.6 7 0 9.4-7 9.4-14.8Z"/><path d="M3.5 21c2.5-6.4 6.6-10.8 13-14.2"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></g></symbol>
+    <symbol id="i-heart-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5h13l1.1 11.2a1.4 1.4 0 0 1-1.4 1.5H5.8a1.4 1.4 0 0 1-1.4-1.5L5.5 8.5Z"/><path d="M9 8.5V6.7a3 3 0 0 1 6 0v1.8"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></g></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></g></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></g></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></g></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 12h14"/></g></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l.9 12.5h9.2L17.5 7M10 11v5M14 11v5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6-4.4-4.3 6.1-.9L12 3.2Z"/></symbol>
+    <symbol id="i-star-fill" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.7 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.1 1.1-6.5L2.6 9.5l6.5-.9L12 2.7Z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h11v10H3zM14 9.5h3.7l3.3 3.4v3.6h-7z"/><circle cx="7" cy="17.5" r="1.9"/><circle cx="17.3" cy="17.5" r="1.9"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.7 5.8v5.4c0 4.5 3 7.5 7.3 9.3 4.3-1.8 7.3-4.8 7.3-9.3V5.8L12 3Z"/><path d="m8.8 12 2.2 2.2 4.4-4.5"/></g></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8.5M12 12.5C12 8 8.5 5.5 4 5.5c0 4.5 2.5 7 8 7ZM12 14.5c0-4 3-6.5 8-6.5 0 4.3-2.6 6.5-8 6.5Z"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></g></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6.2 6.3 6.2 10.6a6.2 6.2 0 0 1-12.4 0C5.8 9.3 12 3 12 3Z"/></g></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16.2 3.6 20.4 7.8 7.8 20.4 3.6 16.2 16.2 3.6Z"/><path d="m8.2 9.8 2 2M11 7l2 2M5.4 12.6l2 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.6l1.9 4.6-2.4 1.5a11.5 11.5 0 0 0 5.3 5.3l1.5-2.4L19.5 15v3.6a1.7 1.7 0 0 1-1.9 1.7A15.8 15.8 0 0 1 3.3 5.9 1.7 1.7 0 0 1 5 4Z"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7.5 8 6 8-6"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.3l3.4 2"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></g></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.9 2.9 5.2-6"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 5 5L19.5 7"/></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8C10 8 7.8 7 7.8 5.5S10.2 4 12 8Zm0 0c2 0 4.2-1 4.2-2.5S13.8 4 12 8Z"/></g></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.7-4.2M4 4.2v4h4M4 13a8 8 0 0 0 14.7 4.2M20 19.8v-4h-4"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></g></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.7" r=".7" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h3M10.5 7H20M4 17h8.5M16 17h4"/><circle cx="8.7" cy="7" r="2"/><circle cx="14.2" cy="17" r="2"/></g></symbol>
+    <symbol id="i-credit-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 9.8h19M6.2 15h4"/></g></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></g></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.2v.1M18 14.7v.1"/></g></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c0-4 3.2-6.3 7.5-6.3s7.5 2.3 7.5 6.3"/></g></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.2 13.8M21 3l-6.4 18-4.4-7.2L3 9.4 21 3Z"/></g></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h8.5M16.5 3.8a2.1 2.1 0 0 1 3 3L8 18.3l-4 1 1-4L16.5 3.8Z"/></g></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M9.6 5.5C6.2 7 4.4 9.8 4.4 13.3c0 3 1.7 5.2 4.2 5.2 2.1 0 3.6-1.5 3.6-3.5 0-1.9-1.3-3.3-3.2-3.3-.4 0-.8.1-1 .2.4-1.6 1.6-2.9 3.3-3.8l-1.7-2.6Zm9 0c-3.4 1.5-5.2 4.3-5.2 7.8 0 3 1.7 5.2 4.2 5.2 2.1 0 3.6-1.5 3.6-3.5 0-1.9-1.3-3.3-3.2-3.3-.4 0-.8.1-1 .2.4-1.6 1.6-2.9 3.3-3.8l-1.7-2.6Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main-content" data-action="skip-main">Bỏ qua điều hướng</a>
+
+  <!-- Thanh thông báo -->
+  <div class="announcement" role="region" aria-label="Thông tin ưu đãi">
+    <div class="container announcement__inner">
+      <p class="announcement__text">
+        <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+        Miễn phí giao hàng tiêu chuẩn cho đơn từ 499.000₫
+        <span class="announcement__sep" aria-hidden="true">·</span>
+        <a href="#/chinh-sach/giao-hang">Xem chính sách</a>
+      </p>
+      <a class="announcement__hotline" href="tel:02873006868">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span>028 7300 6868</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#/" aria-label="Mộc Lâm — Trang chủ">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false"><path d="M30 9c-9.8-.4-16.4 4-16.4 11.5 0 3.7 2.9 6.3 6.5 6.3 7.8 0 10.2-7.7 9.9-17.8Z" fill="currentColor"/><path d="M8.5 32c3.2-8.2 8.6-13.4 16.3-16.8" fill="none" stroke="var(--brand-accent, #d8b36a)" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">mộc lâm</span>
+          <span class="brand__sub">Vườn cây kiểng</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a class="nav-link" href="#/" data-nav="home">Trang chủ</a>
+        <div class="nav-item has-dropdown">
+          <button class="nav-link nav-dropbtn" type="button" data-action="toggle-dropdown" aria-expanded="false" aria-controls="catalog-dropdown" data-nav="catalog">
+            Cây kiểng
+            <svg class="icon icon--xs" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+          </button>
+          <div class="dropdown" id="catalog-dropdown">
+            <div class="dropdown__panel">
+              <div class="dropdown__grid">
+                <a class="dropdown__item" href="#/san-pham?danh-muc=cay-de-ban">
+                  <span class="dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-sprout"></use></svg></span>
+                  <span><strong>Cây để bàn</strong><small>Góc nhỏ thêm sức sống</small></span>
+                </a>
+                <a class="dropdown__item" href="#/san-pham?danh-muc=bonsai">
+                  <span class="dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg></span>
+                  <span><strong>Bonsai</strong><small>Tĩnh tại giữa đời thường</small></span>
+                </a>
+                <a class="dropdown__item" href="#/san-pham?danh-muc=sen-da">
+                  <span class="dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg></span>
+                  <span><strong>Sen đá</strong><small>Mọng nước, đáng yêu</small></span>
+                </a>
+                <a class="dropdown__item" href="#/san-pham?danh-muc=phong-thuy">
+                  <span class="dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-gift"></use></svg></span>
+                  <span><strong>Cây phong thủy</strong><small>Tài lộc, an yên</small></span>
+                </a>
+                <a class="dropdown__item" href="#/san-pham?danh-muc=noi-that">
+                  <span class="dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+                  <span><strong>Cây nội thất</strong><small>Xanh mát cả căn phòng</small></span>
+                </a>
+              </div>
+              <a class="dropdown__feature" href="#/san-pham?danh-muc=bonsai">
+                <img src="assets/images/categories/bonsai-480.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+                <span class="dropdown__feature-text">
+                  <small>Bộ sưu tập</small>
+                  <strong>Bonsai tuyển chọn</strong>
+                  <span>Khám phá <svg class="icon icon--xs" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="#/san-pham?danh-muc=bonsai" data-nav="bonsai">Bonsai</a>
+        <a class="nav-link" href="#/san-pham?danh-muc=sen-da" data-nav="sen-da">Sen đá</a>
+        <a class="nav-link" href="#/cam-nang-cham-cay" data-nav="care">Cẩm nang</a>
+        <a class="nav-link" href="#/gioi-thieu" data-nav="about">Giới thiệu</a>
+        <a class="nav-link" href="#/lien-he" data-nav="contact">Liên hệ</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn header__action" type="button" data-action="open-search" aria-label="Tìm kiếm sản phẩm" title="Tìm kiếm (Ctrl + K)">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+        <a class="icon-btn header__action header__wishlist" href="#/yeu-thich" aria-label="Danh sách yêu thích" title="Yêu thích">
+          <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+          <span class="count-badge" data-wishlist-count hidden>0</span>
+        </a>
+        <button class="icon-btn header__action header__cart-btn" type="button" data-action="open-cart" aria-label="Mở giỏ hàng" title="Giỏ hàng">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
+          <span class="count-badge" data-cart-count hidden>0</span>
+        </button>
+        <button class="icon-btn header__burger" type="button" data-action="open-menu" aria-label="Mở menu" aria-controls="mobile-menu" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nội dung chính -->
+  <main id="main-content" tabindex="-1">
+    <div id="app" class="app">
+      <div class="boot" role="status" aria-live="polite">
+        <span class="boot__leaf" aria-hidden="true"><svg class="icon"><use href="#i-leaf"></use></svg></span>
+        <p>Đang chuẩn bị khu vườn của bạn…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#/" aria-label="Mộc Lâm — Trang chủ">
+          <span class="brand__mark" aria-hidden="true" style="--brand-accent:#173625">
+            <svg viewBox="0 0 40 40" focusable="false"><path d="M30 9c-9.8-.4-16.4 4-16.4 11.5 0 3.7 2.9 6.3 6.5 6.3 7.8 0 10.2-7.7 9.9-17.8Z" fill="currentColor"/><path d="M8.5 32c3.2-8.2 8.6-13.4 16.3-16.8" fill="none" stroke="var(--brand-accent)" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">mộc lâm</span>
+            <span class="brand__sub">Vườn cây kiểng</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Mang một khu vườn nhỏ vào tổ ấm của bạn — từng chậu cây được chọn lọc thủ công và gửi trao bằng cả sự tận tâm.</p>
+        <ul class="footer__contact">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>128 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:02873006868">028 7300 6868</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><a href="mailto:hello@moclam.vn">hello@moclam.vn</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>08:00 – 20:00 · Thứ Hai – Chủ Nhật</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Khám phá</h3>
+        <ul class="footer__links">
+          <li><a href="#/">Trang chủ</a></li>
+          <li><a href="#/san-pham">Tất cả sản phẩm</a></li>
+          <li><a href="#/san-pham?danh-muc=bonsai">Bonsai tuyển chọn</a></li>
+          <li><a href="#/san-pham?danh-muc=sen-da">Sen đá &amp; cây nhỏ</a></li>
+          <li><a href="#/san-pham?danh-muc=phong-thuy">Cây phong thủy</a></li>
+          <li><a href="#/cam-nang-cham-cay">Cẩm nang chăm cây</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Hỗ trợ khách hàng</h3>
+        <ul class="footer__links">
+          <li><a href="#/chinh-sach/giao-hang">Chính sách giao hàng</a></li>
+          <li><a href="#/chinh-sach/doi-tra">Đổi trả &amp; bảo hành 30 ngày</a></li>
+          <li><a href="#/chinh-sach/bao-mat">Chính sách bảo mật</a></li>
+          <li><a href="#/gioi-thieu">Câu chuyện Mộc Lâm</a></li>
+          <li><a href="#/lien-he">Liên hệ &amp; hỗ trợ</a></li>
+          <li><a href="#/lien-he?faq=1">Câu hỏi thường gặp</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__newsletter">
+        <h3>Mỗi tuần một lá thư xanh</h3>
+        <p>Nhận cẩm nang chăm cây, mẹo chọn chậu và ưu đãi dành riêng cho bạn.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label class="sr-only" for="newsletter-email">Địa chỉ email</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Email của bạn" autocomplete="email" inputmode="email" required>
+          <button class="newsletter-form__btn" type="submit" aria-label="Đăng ký nhận cẩm nang">
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </button>
+        </form>
+        <p class="newsletter-form__hint" id="newsletter-hint" role="status" aria-live="polite"></p>
+        <div class="footer__promise">
+          <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <span>Cam kết 30 ngày cây khỏe mạnh</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="footer-year">2026</span> Mộc Lâm. Website demo — đơn hàng &amp; liên hệ được lưu cục bộ trên trình duyệt của bạn.</p>
+      <div class="footer__pay" aria-label="Phương thức thanh toán và bảo mật">
+        <span><svg class="icon" aria-hidden="true"><use href="#i-cash"></use></svg> Thanh toán khi nhận hàng</span>
+        <span><svg class="icon" aria-hidden="true"><use href="#i-bank"></use></svg> Chuyển khoản</span>
+        <span><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> Bảo mật</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lớp phủ & menu di động -->
+  <div class="scrim" id="menu-scrim" data-action="close-overlays" aria-hidden="true"></div>
+  <aside class="mobile-menu" id="mobile-menu" aria-label="Menu di động" aria-hidden="true" inert>
+    <div class="mobile-menu__head">
+      <span class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false"><path d="M30 9c-9.8-.4-16.4 4-16.4 11.5 0 3.7 2.9 6.3 6.5 6.3 7.8 0 10.2-7.7 9.9-17.8Z" fill="currentColor"/><path d="M8.5 32c3.2-8.2 8.6-13.4 16.3-16.8" fill="none" stroke="var(--brand-accent, #d8b36a)" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__text"><span class="brand__name">mộc lâm</span><span class="brand__sub">Vườn cây kiểng</span></span>
+      </span>
+      <button class="icon-btn" type="button" data-action="close-overlays" aria-label="Đóng menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Điều hướng di động">
+      <a href="#/" data-mobile-close>Trang chủ</a>
+      <a href="#/san-pham" data-mobile-close>Tất cả sản phẩm</a>
+      <p class="mobile-menu__label">Danh mục cây</p>
+      <a href="#/san-pham?danh-muc=cay-de-ban" data-mobile-close><svg class="icon" aria-hidden="true"><use href="#i-sprout"></use></svg> Cây để bàn</a>
+      <a href="#/san-pham?danh-muc=bonsai" data-mobile-close><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg> Bonsai</a>
+      <a href="#/san-pham?danh-muc=sen-da" data-mobile-close><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg> Sen đá</a>
+      <a href="#/san-pham?danh-muc=phong-thuy" data-mobile-close><svg class="icon" aria-hidden="true"><use href="#i-gift"></use></svg> Cây phong thủy</a>
+      <a href="#/san-pham?danh-muc=noi-that" data-mobile-close><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Cây nội thất</a>
+      <p class="mobile-menu__label">Mộc Lâm</p>
+      <a href="#/cam-nang-cham-cay" data-mobile-close>Cẩm nang chăm cây</a>
+      <a href="#/gioi-thieu" data-mobile-close>Giới thiệu</a>
+      <a href="#/lien-he" data-mobile-close>Liên hệ</a>
+      <a href="#/yeu-thich" data-mobile-close>Danh sách yêu thích</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>Cần tư vấn chọn cây?</p>
+      <a class="btn btn--primary btn--block" href="tel:02873006868">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        Gọi 028 7300 6868
+      </a>
+      <span>08:00 – 20:00 hằng ngày</span>
+    </div>
+  </aside>
+
+  <!-- Giỏ hàng trượt -->
+  <div class="scrim" id="cart-scrim" data-action="close-overlays" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true" inert>
+    <div class="cart-drawer__head">
+      <div>
+        <span class="eyebrow">Giỏ hàng</span>
+        <h2 id="cart-drawer-title">Cây bạn đã chọn <span class="cart-drawer__count" data-drawer-count></span></h2>
+      </div>
+      <button class="icon-btn" type="button" data-action="close-overlays" aria-label="Đóng giỏ hàng">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="cart-drawer__body" id="cart-drawer-body"></div>
+    <div class="cart-drawer__foot" id="cart-drawer-foot"></div>
+  </aside>
+
+  <!-- Tìm kiếm -->
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-title" aria-hidden="true" inert>
+    <div class="search-modal__backdrop" data-action="close-overlays"></div>
+    <div class="search-modal__dialog">
+      <div class="search-modal__head">
+        <div>
+          <span class="eyebrow" id="search-title">Tìm kiếm</span>
+          <p>Gõ tên loài cây hoặc nhu cầu của bạn, ví dụ “cây chịu bóng”.</p>
+        </div>
+        <button class="icon-btn" type="button" data-action="close-overlays" aria-label="Đóng tìm kiếm">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <form class="search-form" id="search-form" role="search" autocomplete="off">
+        <svg class="icon search-form__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="sr-only" for="search-input">Tên cây cần tìm</label>
+        <input class="search-form__input" id="search-input" name="q" type="search" placeholder="Bạn đang tìm loại cây nào?" maxlength="80">
+        <button class="btn btn--primary btn--sm" type="submit">Tìm kiếm</button>
+      </form>
+      <div class="search-suggest" id="search-suggestions"></div>
+      <div class="search-results" id="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Thông báo nhanh -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast__icon" id="toast-icon"></span>
+    <span class="toast__message" id="toast-message"></span>
+  </div>
+
+  <noscript>
+    <div class="noscript">Website cần bật JavaScript để hiển thị sản phẩm và hoạt động giỏ hàng. Vui lòng bật JavaScript rồi tải lại trang.</div>
+  </noscript>
+</body>
+</html>
